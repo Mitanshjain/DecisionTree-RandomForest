@@ -1,0 +1,57 @@
+-- In which scenario we use linear regression,logistic regression, decisiontree regressor, deciosntree classifier?
+
+-- These four algorithms are used in different scenarios depending on two main things:-
+-- Types of target variable (Continuous or categorical).
+-- Relationship between feature and target.
+
+-- What is Linear regression :-
+-- Linear Regression is used when the output is a continuous number (like price, height, temperature).
+-- For example :- Predicting house price, predicting salary based on experience etc..
+
+
+-- What is logistic regression :- 
+-- Logistic Regression is used when the output is categorical, usually binary (0 or 1).
+-- For example :- Email Spam detection, disease prediction.
+
+-- What is deciosntree algorithms?
+-- In machine learning, deciosntree algorithm that makes prediction by splitting data into branches based on condition.
+
+-- Deciosn tree classifier:-
+-- A Decision tree classifier is used when the target column or output variable is categorical.
+-- Example Problems:- Email :- spam or not spam.
+
+
+-- ----------------------------------------------------Questions on Decision Tree---------------------------------------------------------------
+-- 1 What are the main components of decision tree.
+-- 2 What is root node, decision node, spliting node.
+-- 3 what is gini index and information gain.
+-- 4 how does the decisiontree choose the best spliting.
+-- 5 what is tree pruning.
+-- 6 what are pre pruning and post pruning.
+-- 7 how can prevent over fitting in decsion tree.
+-- 8 What happen if dataset have too many features.
+-- 9 When should you avoid using deciosntree.
+
+-- 1  What are the main components of decision tree.
+-- Main components of Decision tree are:-
+                                -- Root Node
+                                -- Decision Node (Internal Node)
+                                -- Leaf Node (Terminal Node)
+                                -- Branches
+-- Root Node:- The top node of the tree.
+--             Represent the entire.
+--             First feature used split the data.
+
+-- Decision NOde:- A node where condition or test happen.
+--                It split the data into branch.
+
+-- Leaf NOde:- The final output node.
+--             Gives the prediction.
+
+-- Branches:- Connection between nodes.
+--            Represent the result of a decision rule.
+
+-- Splitting Node:- The node where data is divide into subsets.
+--                  usually same as the decision node.
+
+-- 3. what is gini index and information gain.

@@ -1,0 +1,2 @@
+Information Gain :-It measure how much information we gain after splitting the dataset.
+Formula :-    -SumationPIlog**2
